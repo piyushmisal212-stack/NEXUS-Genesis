@@ -1,0 +1,257 @@
+
+/* ==========================================
+   NEXUS - PROJECT GENESIS
+   IDENTITY 0.2 DARK THEME
+   ========================================== */
+
+QMainWindow, QWidget#root {
+    background: #080d15;
+}
+
+QWidget {
+    color: #e2e8f0;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+
+/* MAIN PANELS */
+
+QFrame#sidebar,
+QFrame#workspace,
+QFrame#systemPanel {
+    background: #0d1521;
+    border: 1px solid #263344;
+    border-radius: 14px;
+}
+
+
+/* TYPOGRAPHY */
+
+QLabel#brand {
+    color: #22d3ee;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+QLabel#heading {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+QLabel#muted {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+QLabel#accent {
+    color: #67e8f9;
+    font-weight: bold;
+}
+
+
+/* NAVIGATION */
+
+QPushButton {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: left;
+    color: #94a3b8;
+}
+
+QPushButton:hover {
+    background: #182b3d;
+    color: #22d3ee;
+}
+
+QPushButton:checked {
+    background: #132c3d;
+    color: #67e8f9;
+}
+
+QPushButton:disabled {
+    color: #475569;
+}
+
+
+/* MESSAGE COMPOSER */
+
+QLineEdit,
+QPlainTextEdit {
+    background: #142131;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px;
+    color: #e2e8f0;
+    font-size: 15px;
+}
+
+QLineEdit:focus,
+QPlainTextEdit:focus {
+    border: 1px solid #22d3ee;
+}
+
+
+/* PERSONALITY PROGRESS BARS */
+
+QProgressBar {
+    background: #263344;
+    border: none;
+    border-radius: 3px;
+    max-height: 6px;
+}
+
+QProgressBar::chunk {
+    background: #22d3ee;
+    border-radius: 3px;
+}
+
+
+/* PRIMARY BUTTONS */
+
+QPushButton#sendButton {
+    background: #22d3ee;
+    color: #080d15;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 12px 22px;
+}
+
+QPushButton#sendButton:hover {
+    background: #67e8f9;
+}
+
+QPushButton#sendButton:disabled {
+    background: #263344;
+    color: #64748b;
+}
+
+
+/* SECONDARY BUTTONS */
+
+QPushButton#secondaryButton {
+    background: #142131;
+    border: 1px solid #263344;
+    color: #94a3b8;
+    padding: 7px 12px;
+}
+
+QPushButton#secondaryButton:hover {
+    color: #67e8f9;
+    border-color: #22d3ee;
+}
+
+QPushButton#secondaryButton:disabled {
+    color: #475569;
+}
+
+
+/* SCROLL AREAS */
+
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QScrollArea > QWidget > QWidget {
+    background: #0d1521;
+}
+
+
+/* USER MESSAGE BUBBLES */
+
+QFrame#userCard {
+    background: #18374a;
+    border: 1px solid #285067;
+    border-radius: 14px;
+}
+
+
+/* NEXUS MESSAGE BUBBLES */
+
+QFrame#assistantCard {
+    background: #111e2c;
+    border: 1px solid #263344;
+    border-radius: 14px;
+}
+
+
+/* MESSAGE CONTENT */
+
+QTextBrowser#messageBody {
+    background: transparent;
+    border: none;
+    color: #e2e8f0;
+    font-size: 16px;
+    selection-background-color: #18506a;
+}
+
+
+/* SCROLLBARS */
+
+QScrollBar:vertical {
+    background: #0d1521;
+    width: 8px;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background: #334155;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #22d3ee;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+
+/* PERSONALITY SETTINGS */
+
+QFrame#settingsCard {
+    background: #111e2c;
+    border: 1px solid #263344;
+    border-radius: 12px;
+}
+
+
+/* PERSONALITY SLIDERS */
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #263344;
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #22d3ee;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #67e8f9;
+    border: 2px solid #0d1521;
+    width: 17px;
+    height: 17px;
+    margin: -7px 0;
+    border-radius: 10px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: white;
+}
+
+QSlider::sub-page:horizontal:disabled {
+    background: #475569;
+}
+
+QSlider::handle:horizontal:disabled {
+    background: #64748b;
+}

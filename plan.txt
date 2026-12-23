@@ -1,0 +1,14 @@
+NEXUS_GENESIS/
+├── main.py
+├── config.py
+├── core/
+│   ├── __init__.py
+│   └── assistant.py
+├── providers/
+│   ├── __init__.py
+│   └── nvidia.py
+├── tests/
+├── .env
+├── .gitignore
+├── requirements.txt
+└── README.md

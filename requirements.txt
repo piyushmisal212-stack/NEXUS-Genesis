@@ -1,0 +1,6 @@
+openai
+python-dotenv
+pytest
+PySide6
+matplotlib
+numpy
