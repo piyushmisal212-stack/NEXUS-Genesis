@@ -8,6 +8,9 @@
 ![Persistence](https://img.shields.io/badge/Persistence-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Testing](https://img.shields.io/badge/Tests-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
+<img width="1919" height="1063" alt="image" src="https://github.com/user-attachments/assets/9734b69a-0d1f-4b6f-b7b9-e73da806fbe8" />
+
+
 NEXUS Genesis brings streaming AI chat, persistent conversation history, local speech processing, image analysis, web research, and approval-based desktop actions into a PySide6 application. An NVIDIA-hosted Nemotron model provides language and vision inference. SQLite, audio processing, diagram rendering, and approved tool execution run on the user's machine.
 
 The project explores how to pair model-generated responses with deterministic engineering tools and user-supervised actions. For example, a student can analyse a robotics block diagram, save a design preference for later conversations, render a beam-deflection diagram, or review a proposed action to create project notes.
